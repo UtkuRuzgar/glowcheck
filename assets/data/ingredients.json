@@ -1,0 +1,481 @@
+[
+    {
+        "inci": "Water",
+        "safetyRating": 1,
+        "risks": [],
+        "description": "The basis of life and most cosmetic products. Generally harmless.",
+        "source": "EWG Skin Deep",
+        "function": "Solvent",
+        "skin_type_impact": {
+            "Dry": 10,
+            "Oily": 10,
+            "Sensitive": 10,
+            "Acne-Prone": 10
+        },
+        "dermatologist_note": "A neutral base that helps deliver active ingredients into the skin without irritation.",
+        "tags": [
+            "Hydrating",
+            "Neutral"
+        ]
+    },
+    {
+        "inci": "Glycerin",
+        "safetyRating": 1,
+        "risks": [],
+        "description": "A humectant that pulls water into the outer layer of skin.",
+        "source": "CIR Safety Review",
+        "function": "Humectant",
+        "skin_type_impact": {
+            "Dry": 10,
+            "Oily": 8,
+            "Sensitive": 10,
+            "Acne-Prone": 9
+        },
+        "dermatologist_note": "A gold-standard hydrating ingredient that rarely causes breakouts or irritation.",
+        "tags": [
+            "Vegan",
+            "Hydrating",
+            "Non-Comedogenic"
+        ]
+    },
+    {
+        "inci": "Niacinamide",
+        "safetyRating": 1,
+        "risks": [],
+        "description": "Vitamin B3. Excellent for skin barrier repair and brightening.",
+        "source": "PubMed Central",
+        "function": "Active / Cell-Communicating",
+        "skin_type_impact": {
+            "Dry": 8,
+            "Oily": 10,
+            "Sensitive": 7,
+            "Acne-Prone": 10
+        },
+        "dermatologist_note": "Incredible multi-tasker. Regulates sebum production for oily skin and fades post-acne marks, though high concentrations (>5%) can sometimes flush sensitive skin.",
+        "tags": [
+            "Brightening",
+            "Sebum-Regulating",
+            "Anti-Aging"
+        ]
+    },
+    {
+        "inci": "Fragrance",
+        "safetyRating": 8,
+        "risks": [
+            "Allergen",
+            "Irritant",
+            "Potential Endocrine Disruption"
+        ],
+        "description": "Catch-all term for undeclared chemicals. High risk of dermatitis.",
+        "source": "EWG Skin Deep; AAD",
+        "function": "Perfuming",
+        "skin_type_impact": {
+            "Dry": 4,
+            "Oily": 5,
+            "Sensitive": 1,
+            "Acne-Prone": 4
+        },
+        "dermatologist_note": "The #1 cause of contact dermatitis in cosmetics. Always avoid if you have sensitive skin, eczema, or rosacea.",
+        "tags": [
+            "Allergen",
+            "Synthetic"
+        ]
+    },
+    {
+        "inci": "Parfum",
+        "safetyRating": 8,
+        "risks": [
+            "Allergen",
+            "Irritant"
+        ],
+        "description": "Synonym for Fragrance. Often contains phthalates.",
+        "source": "EWG Skin Deep",
+        "function": "Perfuming",
+        "skin_type_impact": {
+            "Dry": 4,
+            "Oily": 5,
+            "Sensitive": 1,
+            "Acne-Prone": 4
+        },
+        "dermatologist_note": "Can trigger severe redness and barrier disruption in reactive skin profiles.",
+        "tags": [
+            "Allergen"
+        ]
+    },
+    {
+        "inci": "Methylisothiazolinone",
+        "safetyRating": 7,
+        "risks": [
+            "Allergen",
+            "Neurotoxicity (High Doses)"
+        ],
+        "description": "Preservative. Named 'Allergen of the Year' by American Contact Dermatitis Society.",
+        "source": "ACDS; ECHA",
+        "function": "Preservative",
+        "skin_type_impact": {
+            "Dry": 3,
+            "Oily": 4,
+            "Sensitive": 1,
+            "Acne-Prone": 3
+        },
+        "dermatologist_note": "A notorious sensitizer. We strongly recommend avoiding leave-on products containing this preservative.",
+        "tags": [
+            "Sensitizer",
+            "Toxic"
+        ]
+    },
+    {
+        "inci": "Phenoxyethanol",
+        "safetyRating": 4,
+        "risks": [
+            "Irritant"
+        ],
+        "description": "Common preservative. Safe in low concentrations, but can irritate sensitive skin.",
+        "source": "CIR Safety Review",
+        "function": "Preservative",
+        "skin_type_impact": {
+            "Dry": 6,
+            "Oily": 7,
+            "Sensitive": 4,
+            "Acne-Prone": 7
+        },
+        "dermatologist_note": "A globally accepted alternative to parabens, but can cause a stinging sensation on compromised skin barriers.",
+        "tags": [
+            "Paraben-Free"
+        ]
+    },
+    {
+        "inci": "Propylparaben",
+        "safetyRating": 7,
+        "risks": [
+            "Endocrine Disruptor"
+        ],
+        "description": "Long-chain paraben linked to hormone disruption in some studies.",
+        "source": "ECHA Candidate List",
+        "function": "Preservative",
+        "skin_type_impact": {
+            "Dry": 5,
+            "Oily": 5,
+            "Sensitive": 5,
+            "Acne-Prone": 5
+        },
+        "dermatologist_note": "While effective at preventing mold, accumulating long-chain parabens is discouraged due to potential hormonal mimicking.",
+        "tags": [
+            "Endocrine Disruptor"
+        ]
+    },
+    {
+        "inci": "Butylparaben",
+        "safetyRating": 7,
+        "risks": [
+            "Endocrine Disruptor"
+        ],
+        "description": "Strong evidence for endocrine disruption activity.",
+        "source": "European Commission SCCS",
+        "function": "Preservative",
+        "skin_type_impact": {
+            "Dry": 5,
+            "Oily": 5,
+            "Sensitive": 5,
+            "Acne-Prone": 5
+        },
+        "dermatologist_note": "Banned in several regions for cosmetic use due to suspected reproductive toxicity.",
+        "tags": [
+            "Endocrine Disruptor",
+            "Banned-EU"
+        ]
+    },
+    {
+        "inci": "Retinol",
+        "safetyRating": 5,
+        "risks": [
+            "Developmental Toxicity (High Doses)",
+            "Irritant"
+        ],
+        "description": "Vitamin A derivative. Excellent for anti-aging but usually not safe for use during pregnancy.",
+        "source": "EWG Skin Deep",
+        "function": "Active / Anti-Aging",
+        "skin_type_impact": {
+            "Dry": 4,
+            "Oily": 8,
+            "Sensitive": 3,
+            "Acne-Prone": 9
+        },
+        "dermatologist_note": "The gold standard for fine lines and acne. Requires slow integration into the routine to prevent retinization (peeling/redness).",
+        "tags": [
+            "Anti-Aging",
+            "Cell-Turnover",
+            "Pregnancy-Risk"
+        ]
+    },
+    {
+        "inci": "Oxybenzone",
+        "safetyRating": 8,
+        "risks": [
+            "Endocrine Disruptor",
+            "Photoallergen"
+        ],
+        "description": "Chemical sunscreen filter. Associated with Hirshsprung's disease and coral bleaching.",
+        "source": "PubMed; NOAA",
+        "function": "UV Filter",
+        "skin_type_impact": {
+            "Dry": 5,
+            "Oily": 6,
+            "Sensitive": 2,
+            "Acne-Prone": 4
+        },
+        "dermatologist_note": "Known to absorb deeply into the bloodstream and trigger allergic reactions. Mineral alternatives are preferred.",
+        "tags": [
+            "Chemical-Filter",
+            "Coral-Toxic"
+        ]
+    },
+    {
+        "inci": "Sodium Lauryl Sulfate",
+        "safetyRating": 5,
+        "risks": [
+            "Irritant"
+        ],
+        "description": "Strong surfactant. Can strip skin barrier oils.",
+        "source": "CIR Safety Review",
+        "function": "Surfactant / Cleansing",
+        "skin_type_impact": {
+            "Dry": 2,
+            "Oily": 5,
+            "Sensitive": 1,
+            "Acne-Prone": 3
+        },
+        "dermatologist_note": "A harsh detergent that strips natural lipids from the skin. Highly discouraged for dry or eczema-prone individuals.",
+        "tags": [
+            "Harsh",
+            "Stripping"
+        ]
+    },
+    {
+        "inci": "Sodium Laureth Sulfate",
+        "safetyRating": 3,
+        "risks": [
+            "Contamination Concern (1,4-Dioxane)"
+        ],
+        "description": "Milder than SLS, but production process can create carcinogenic byproduct 1,4-Dioxane.",
+        "source": "FDA",
+        "function": "Surfactant / Cleansing",
+        "skin_type_impact": {
+            "Dry": 4,
+            "Oily": 7,
+            "Sensitive": 3,
+            "Acne-Prone": 5
+        },
+        "dermatologist_note": "Milder than SLS due to ethoxylation, but still too drying for extremely sensitive or rosacea-prone skin.",
+        "tags": [
+            "Foaming"
+        ]
+    },
+    {
+        "inci": "Aloe Barbadensis Leaf Juice",
+        "safetyRating": 1,
+        "risks": [],
+        "description": "Soothing plant extract.",
+        "source": "CIR Safety Review",
+        "function": "Soothing Agent",
+        "skin_type_impact": {
+            "Dry": 9,
+            "Oily": 9,
+            "Sensitive": 10,
+            "Acne-Prone": 8
+        },
+        "dermatologist_note": "Provides excellent lightweight hydration and anti-inflammatory benefits.",
+        "tags": [
+            "Vegan",
+            "Organic",
+            "Soothing"
+        ]
+    },
+    {
+        "inci": "Panthenol",
+        "safetyRating": 1,
+        "risks": [],
+        "description": "Pro-vitamin B5. Soothing and moisturizing.",
+        "source": "CIR Safety Review",
+        "function": "Humectant / Soothing",
+        "skin_type_impact": {
+            "Dry": 10,
+            "Oily": 8,
+            "Sensitive": 10,
+            "Acne-Prone": 8
+        },
+        "dermatologist_note": "Fantastic for repairing a damaged skin barrier and reducing redness.",
+        "tags": [
+            "Barrier-Repair",
+            "Healing"
+        ]
+    },
+    {
+        "inci": "Titanium Dioxide",
+        "safetyRating": 3,
+        "risks": [
+            "Inhalation Toxicity (Powder form)"
+        ],
+        "description": "Physical sunscreen. Safe on skin, potentially harmful if inhaled as nano-powder.",
+        "source": "IARC",
+        "function": "UV Filter (Physical)",
+        "skin_type_impact": {
+            "Dry": 7,
+            "Oily": 9,
+            "Sensitive": 10,
+            "Acne-Prone": 8
+        },
+        "dermatologist_note": "A premier choice for sensitive skin sun protection as it sits on top of the skin rather than absorbing.",
+        "tags": [
+            "Mineral-Filter",
+            "Reef-Safe"
+        ]
+    },
+    {
+        "inci": "Talc",
+        "safetyRating": 5,
+        "risks": [
+            "Contamination Concern (Asbestos)"
+        ],
+        "description": "Mineral powder. Mined near asbestos, leading to potential contamination risks.",
+        "source": "FDA",
+        "function": "Absorbent",
+        "skin_type_impact": {
+            "Dry": 3,
+            "Oily": 9,
+            "Sensitive": 5,
+            "Acne-Prone": 6
+        },
+        "dermatologist_note": "Excellent at absorbing oil, but severe quality control concerns exist regarding asbestos cross-contamination during mining.",
+        "tags": [
+            "Mattifying",
+            "Contamination-Risk"
+        ]
+    },
+    {
+        "inci": "BHT",
+        "safetyRating": 6,
+        "risks": [
+            "Endocrine Disruptor",
+            "Organ Toxicity"
+        ],
+        "description": "Butylated hydroxytoluene. Synthetic antioxidant.",
+        "source": "EWG Skin Deep",
+        "function": "Antioxidant / Preservative",
+        "skin_type_impact": {
+            "Dry": 5,
+            "Oily": 5,
+            "Sensitive": 4,
+            "Acne-Prone": 5
+        },
+        "dermatologist_note": "A synthetic antioxidant that is increasingly being phased out due to accumulating toxicity concerns.",
+        "tags": [
+            "Synthetic"
+        ]
+    },
+    {
+        "inci": "Petrolatum",
+        "safetyRating": 4,
+        "risks": [
+            "Contamination Concern (PAHs)"
+        ],
+        "description": "Petroleum jelly. Safe if fully refined; unrefined grades can contain carcinogens.",
+        "source": "ECHA",
+        "function": "Occlusive",
+        "skin_type_impact": {
+            "Dry": 10,
+            "Oily": 2,
+            "Sensitive": 9,
+            "Acne-Prone": 3
+        },
+        "dermatologist_note": "The ultimate moisture locker for dry, cracked skin. Historically feared for clogging pores, but cosmetic grade is technically non-comedogenic; however, its heavy nature can trap sweat and sebum in oily skin.",
+        "tags": [
+            "Occlusive",
+            "Healing",
+            "Heavy"
+        ]
+    },
+    {
+        "inci": "Formaldehyde",
+        "safetyRating": 10,
+        "risks": [
+            "Carcinogen",
+            "Sensitizer"
+        ],
+        "description": "Known human carcinogen. Rarely added directly, but 'releasers' are common.",
+        "source": "IARC; NTP",
+        "function": "Preservative",
+        "skin_type_impact": {
+            "Dry": 1,
+            "Oily": 1,
+            "Sensitive": 1,
+            "Acne-Prone": 1
+        },
+        "dermatologist_note": "Extremely toxic. Causes severe allergic contact dermatitis and is a known carcinogen.",
+        "tags": [
+            "Carcinogen",
+            "Toxic"
+        ]
+    },
+    {
+        "inci": "DMDM Hydantoin",
+        "safetyRating": 7,
+        "risks": [
+            "Formaldehyde Releaser"
+        ],
+        "description": "Preservative that releases small amounts of formaldehyde over time.",
+        "source": "Contact Dermatitis Institute",
+        "function": "Preservative",
+        "skin_type_impact": {
+            "Dry": 3,
+            "Oily": 4,
+            "Sensitive": 1,
+            "Acne-Prone": 3
+        },
+        "dermatologist_note": "Used to prevent bacterial growth but slowly off-gasses formaldehyde. Highly problematic for sensitive skin.",
+        "tags": [
+            "Formaldehyde-Releaser"
+        ]
+    },
+    {
+        "inci": "Imidazolidinyl Urea",
+        "safetyRating": 6,
+        "risks": [
+            "Formaldehyde Releaser"
+        ],
+        "description": "Common formaldehyde-releasing preservative.",
+        "source": "EWG",
+        "function": "Preservative",
+        "skin_type_impact": {
+            "Dry": 4,
+            "Oily": 5,
+            "Sensitive": 2,
+            "Acne-Prone": 4
+        },
+        "dermatologist_note": "Can trigger sensitivities over prolonged use. Often used in conjunction with parabens.",
+        "tags": [
+            "Formaldehyde-Releaser"
+        ]
+    },
+    {
+        "inci": "Isopropyl Myristate",
+        "safetyRating": 3,
+        "risks": [
+            "Comedogenic"
+        ],
+        "description": "A synthetic oil used to reduce the heavy, greasy feel in lotions.",
+        "source": "Journal of the American Academy of Dermatology",
+        "function": "Emollient / Texture Enhancer",
+        "skin_type_impact": {
+            "Dry": 8,
+            "Oily": 2,
+            "Sensitive": 7,
+            "Acne-Prone": 1
+        },
+        "dermatologist_note": "Notoriously highly comedogenic. Excellent for extremely dry skin on the body, but a primary culprit for severe cystic acne when used on the face by acne-prone individuals.",
+        "tags": [
+            "Comedogenic",
+            "Emollient"
+        ]
+    }
+]
